@@ -7,7 +7,7 @@ This repository contains M Arslan Arshad's professional resume and CV with multi
 - **Name**: M Arslan Arshad
 - **Role**: Senior Software Engineer (Backend Specialist)
 - **Location**: Dubai, UAE
-- **Experience**: 8+ years in backend development, microservices, distributed systems
+- **Experience**: 9 years in backend development, microservices, distributed systems
 - **Education**:
   - MS in Computer Science (CGPA: 3.35/4.0) - NUST SEECS, Islamabad (2018-2022)
     - Specialization: Intelligent Information Systems (IIS)
@@ -186,8 +186,8 @@ Edit: `templates/awesome-cv/sections/cv/aitools.tex`
 - Already fixed in current files
 
 ### CGPA Values (ACCURATE)
-- MS: 3.19/4.0 (NOT 3.5)
-- BS: 3.67/4.0 (NOT 3.53)
+- MS: 3.35/4.0
+- BS: 3.67/4.0
 
 ### Template Requirements
 - **Awesome-CV**: Requires XeLaTeX (uses custom fonts)
@@ -226,7 +226,7 @@ Edit: `templates/awesome-cv/sections/cv/aitools.tex`
 3. **Font issues**: Ensure `\begin{cvitems}` is inside `\cventry{...}{...}{...}{...}{ HERE }`
 4. **Building**: Use Docker commands or GitHub Actions, not local LaTeX installation
 5. **Testing changes**: Run `make` locally before pushing to verify compilation
-6. **CGPA accuracy**: Always use 3.19 for MS and 3.67 for BS
+6. **CGPA accuracy**: Always use 3.35 for MS and 3.67 for BS
 
 ## 🎯 Common Requests
 
